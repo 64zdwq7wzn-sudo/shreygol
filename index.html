@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shrey Gol, IT Business and Systems Analyst</title>
 <meta name="claude:search" content="A personal portfolio site for an IT business and systems analyst. The home page is a short overview: a deep green hero with the name, links to the resume, LinkedIn and GitHub, and a career timeline chart, then project cards, a row of tool logos and contact. Tabs open full case studies and the full work history. Also called a resume site or personal homepage.">
-<meta name="description" content="Shrey Gol, IT business and systems analyst. Odoo ERP rollout at an investment-casting foundry, two live web projects, and two years of IT support.">
+<meta name="description" content="Shrey Gol, IT business and systems analyst. Odoo ERP rollout at an investment-casting foundry, four live web projects, and two years of IT support.">
 <meta property="og:title" content="Shrey Gol, IT Business and Systems Analyst">
-<meta property="og:description" content="Odoo ERP rollout, two live web projects, and two years of IT support.">
+<meta property="og:description" content="Odoo ERP rollout, four live web projects, and two years of IT support.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1E3BD1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3BD1'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23F3F4EF' text-anchor='middle'%3ESG%3C/text%3E%3Ccircle cx='50' cy='50' r='5' fill='%23FF8A65'/%3E%3C/svg%3E">
@@ -168,6 +168,7 @@ html{scroll-padding-top:80px}
 .flowpic li{font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.12);transition:background .3s,color .3s}
 .flowpic li.lit{background:#fff;color:#1E3BD1}
 .flowpic small{font-size:13.5px;color:var(--on2)}
+@media(min-width:641px){.card.wide{grid-column:1/-1}.card.wide .in{flex-direction:row}.card.wide .pic{flex:0 0 58%}.card.wide .body{align-content:center;padding:28px 32px}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}}
 </style>
 <section class="band" id="projects" aria-labelledby="pr-h">
@@ -189,6 +190,10 @@ html{scroll-padding-top:80px}
    <article class="card"><div class="in">
     <div class="pic"><img src="img/fd-overview.webp" width="1200" height="750" loading="lazy" alt="Fraud Desk overview dashboard"></div>
     <div class="body"><h3><a href="#fraud">Fraud Desk</a></h3><p>21.6M synthetic card payments, three ways to catch fraud.</p></div></div>
+   </article>
+   <article class="card wide"><div class="in">
+    <div class="pic"><img src="img/fma-home.webp" width="1200" height="750" loading="lazy" alt="Freedom Martyrs Atlas: district map of India with the number of martyrs in each district"></div>
+    <div class="body"><h3><a href="#martyrs">Freedom Martyrs Atlas</a></h3><p>12,913 martyrs of India’s freedom struggle, mapped to today’s districts, in English and Hindi.</p></div></div>
    </article>
   </div>
  </div>
@@ -318,7 +323,7 @@ html{scroll-padding-top:80px}
 
 <div class="view" id="v-erp" data-title="Odoo ERP rollout, Shrey Gol">
  <section class="page" aria-labelledby="erp-h"><div class="wrap">
-  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a></nav>
+  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a><a href="#martyrs">Freedom Martyrs Atlas</a></nav>
   <h1 id="erp-h">Odoo ERP rollout at an investment-casting foundry</h1>
   <p class="sub">Business Systems Analyst, MRK Steel Cast. Jan 2026 to now.</p>
   <div class="cs">
@@ -360,7 +365,7 @@ html{scroll-padding-top:80px}
 
 <div class="view" id="v-kautilya" data-title="Kautilya's Treasury, Shrey Gol">
  <section class="page" aria-labelledby="kt-h"><div class="wrap">
-  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a></nav>
+  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a><a href="#martyrs">Freedom Martyrs Atlas</a></nav>
   <h1 id="kt-h">Kautilya’s Treasury</h1>
   <p class="sub">Personal project, live since December 2026.</p>
   <div class="links"><a href="https://kautilya-treasury.vercel.app" target="_blank" rel="noopener">Open the site</a><a href="https://github.com/64zdwq7wzn-sudo/kautilya-s-arthashastra" target="_blank" rel="noopener">See the code</a></div>
@@ -383,7 +388,7 @@ html{scroll-padding-top:80px}
 
 <div class="view" id="v-atlas" data-title="Defence Entry Atlas, Shrey Gol">
  <section class="page" aria-labelledby="dea-h"><div class="wrap">
-  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a></nav>
+  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a><a href="#martyrs">Freedom Martyrs Atlas</a></nav>
   <h1 id="dea-h">Defence Entry Atlas</h1>
   <p class="sub">Personal project, live since December 2026.</p>
   <div class="links"><a href="https://defence-entry-atlas.vercel.app" target="_blank" rel="noopener">Open the site</a><a href="https://github.com/64zdwq7wzn-sudo/defence-entry-atlas" target="_blank" rel="noopener">See the code</a></div>
@@ -405,7 +410,7 @@ html{scroll-padding-top:80px}
 
 <div class="view" id="v-fraud" data-title="Fraud Desk, Shrey Gol">
  <section class="page" aria-labelledby="fd-h"><div class="wrap">
-  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a></nav>
+  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a><a href="#martyrs">Freedom Martyrs Atlas</a></nav>
   <h1 id="fd-h">Fraud Desk</h1>
   <p class="sub">Personal project, December 2026. Synthetic data.</p>
   <div class="links"><a href="https://frauddesk.vercel.app" target="_blank" rel="noopener">Open the site</a><a href="https://github.com/64zdwq7wzn-sudo/fraud-desk" target="_blank" rel="noopener">See the code</a></div>
@@ -421,6 +426,28 @@ html{scroll-padding-top:80px}
     <div><strong>92.8% precision</strong><span>LightGBM at 100 reviews a day, on the unseen test months</span></div>
     <div><strong>$5.47M vs $1.21M</strong><span>Fraud value flagged by LightGBM vs hand-written rules</span></div>
     <div><strong>26 features</strong><span>Velocity, amount, time, location and merchant behaviour</span></div>
+   </div>
+  </div>
+ </div></section>
+</div>
+
+<div class="view" id="v-martyrs" data-title="Freedom Martyrs Atlas, Shrey Gol">
+ <section class="page" aria-labelledby="fma-h"><div class="wrap">
+  <nav class="ptabs" aria-label="Projects"><a href="#erp">Odoo ERP rollout</a><a href="#kautilya">Kautilya’s Treasury</a><a href="#atlas">Defence Entry Atlas</a><a href="#fraud">Fraud Desk</a><a href="#martyrs">Freedom Martyrs Atlas</a></nav>
+  <h1 id="fma-h">Freedom Martyrs Atlas</h1>
+  <p class="sub">Personal project, live since December 2026. English and Hindi.</p>
+  <div class="links"><a href="https://freedommartyrsatlas.vercel.app" target="_blank" rel="noopener">Open the site</a><a href="https://github.com/64zdwq7wzn-sudo/freedom-atlas" target="_blank" rel="noopener">See the code</a></div>
+  <div class="hero2"><img src="img/fma-home.webp" width="1200" height="750" loading="lazy" alt="Freedom Martyrs Atlas: district map of India with the number of martyrs in each district"></div>
+  <div class="cs">
+   <div class="txt">
+    <p>A free memorial and search tool for the Dictionary of Martyrs, the Government of India’s record of people who died in the freedom struggle between 1857 and 1947. You can search a name, start from your district on the map, or open an event such as Jallianwala Bagh or the Indian National Army, and every record points to its volume and page.</p>
+    <p>Behind it is a Python pipeline that reads the seven volumes and matches old village and district names, such as Lyallpur and Montgomery, to present-day districts in India, Pakistan and Bangladesh. Uncertain cases stay visible: a martyr whose entry records no district is listed by province, not guessed. The site shows facts and page references only, never the dictionary’s text.</p>
+   </div>
+   <div class="facts">
+    <div><strong>12,913 martyrs</strong><span>From the seven official volumes, 1857 to 1947</span></div>
+    <div><strong>10,700 on a district</strong><span>The other 2,213 on province lists</span></div>
+    <div><strong>81 double entries merged</strong><span>Each pair checked by reading both entries</span></div>
+    <div><strong>Tested down to 320 px</strong><span>Browser, keyboard, print and offline checks</span></div>
    </div>
   </div>
  </div></section>
@@ -457,7 +484,7 @@ html{scroll-padding-top:80px}
 {
  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const views=[...document.querySelectorAll('.view')];
- const projects=['erp','kautilya','atlas','fraud'];
+ const projects=['erp','kautilya','atlas','fraud','martyrs'];
  const nav=document.querySelector('.top nav'), ind=nav.querySelector('.ind');
  function moveInd(){
   const a=nav.querySelector('a[aria-current]');
@@ -475,6 +502,7 @@ html{scroll-padding-top:80px}
    on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
   });
   v.querySelectorAll('.ptabs a').forEach(a=>a.getAttribute('href')==='#'+key?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const cur=v.querySelector('.ptabs a[aria-current]');if(cur){const n=cur.parentElement;n.scrollLeft=cur.offsetLeft-n.offsetLeft-(n.clientWidth-cur.offsetWidth)/2}
   moveInd();
   if(target&&!target.classList.contains('view'))target.scrollIntoView();
   else if(prev!==v||h==='home')window.scrollTo(0,0);
